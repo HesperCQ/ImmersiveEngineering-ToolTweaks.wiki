@@ -1,0 +1,35 @@
+# Immersive Engineering - Tool Tweaks
+
+An Immersive Engineering add-on that allows balancing of some IE Tools using datapacks.
+In many modpacks Immersive Engineering Tools seem to fall behind due to more powerful tools existing in other mods.
+This Add-On is supposed to make adjusting IE Tools easier.
+
+## Features
+- Railgun
+  - Modify & add ammunition
+    - Launch: Input Item, Charge Duration, Speed, Deviation
+    - Projectile: Damage, Gravity, On-Hit-Commands, Ignores-Arrow-Deflection, Colors 
+- Drill
+  - Add new Drill Heads with custom attributes
+    - Mining: Size, Depth, Speed, Tier
+      - Vein Mining: Block Filter, Limit
+    - Visuals: Default or custom Textures, Color
+    - Other: Attack Damage, Durability, Repair Material
+- Manual
+  - Additional pages in the Manual
+    - Drill Head pages showing stats and crafting recipe (only when recipe is crafting or blueprint)
+    - Also shows recipe for Advanced Drill Heads Blueprint if recipe exists
+    - Railgun Ammunition shows stats (extra text can be added via resource pack to explain what happens due to on-hit-commands)
+- Some default content
+  - Added Diamond Drill Head
+  - Added Netherite Drill Head
+  - Added Echo Drill Head (Example for Vein Mining)
+  - Added Pneumatic Drill Head (Example for Mining Depth)
+  - Added Recipes for new drill heads using a new custom blueprint
+  - Modified Blaze Rods to no longer set players on fire (due to no command existing for setting players on fire). Instead they can set blocks on fire and the on fire duration for mobs was tripled
+  - Added Lightning Rods as railgun ammunition (they have a longer charge time and spawn lightning during thunderstorms) 
+
+## Quick Start for Modpack Authors / Server Admins
+→ Adding Drill Heads
+→ Adjusting Railgun Ammo  
+→ Disabling Default Content
