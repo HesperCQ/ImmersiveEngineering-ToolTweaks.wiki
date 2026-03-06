@@ -30,6 +30,19 @@ This Add-On is supposed to make adjusting IE Tools easier.
   - Added Lightning Rods as railgun ammunition (they have a longer charge time and spawn lightning during thunderstorms) 
 
 ## Quick Start for Modpack Authors / Server Admins
-→ Adding Drill Heads
-→ Adjusting Railgun Ammo  
-→ Disabling Default Content
+- Adding Drill Heads
+- Adjusting Railgun Ammo  
+- Disabling Default Content
+
+## How to contribute
+### Translations
+Feel free to create a pull request but make sure that everything needed for the default content is translated (check the Resource Pack pages).
+### Other
+Idk. If it looks good I might merge it :)
+
+## Known Issues / Limitations
+- Custom Drill Heads are difficult to use as ingredients for crafting recipes as they are all the same item, only with different nbt (similar to potions)
+- Blaze Rods do not set players on fire (if someone provides a command that works reliably I can fix this)
+- Launch Data for Ender-Pearl, Trident & Sawblade can not be adjusted
+- Railgun Projectiles look like they are flying in the wrong direction - This is a general minecraft issue, check out my fix in case you do not have another mod installed that fixes that:
+- No port to other versions is planned at the moment
