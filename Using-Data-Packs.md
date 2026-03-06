@@ -8,10 +8,10 @@ You can copy the structure from here, and delete all files that you do not want 
 ## Disable Railgun Ammunition
 ## Disabling Content in KubeJS
 
-# Adding Drill Heads
+# Add Drill Head
 ## Attributes
-## Adding Drill Head Recipes
-## Adding Drill Head Resources
+## Add Drill Head Recipes
+## Add Drill Head Resources
 
-# Adding Railgun Ammunition Types
+# Adjust / Add Railgun Ammunition
 ## Attributes
