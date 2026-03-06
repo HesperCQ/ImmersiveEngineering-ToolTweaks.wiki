@@ -6,7 +6,7 @@ You can copy the structure from here, and delete all files that you do not want 
 ## Disable Drill Heads
 ## Disable Drill Heads Blueprint
 ## Disable Railgun Ammunition
-## Disabling Content in KubeJS
+## Disable Content in KubeJS
 
 # Add Drill Head
 ## Attributes
