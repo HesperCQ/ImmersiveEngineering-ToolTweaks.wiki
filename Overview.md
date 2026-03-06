@@ -6,7 +6,7 @@ This Add-On is supposed to make adjusting IE Tools easier.
 
 ## Features
 - Railgun
-  - Modify & add ammunition
+  - Add ammunition & modify attributes
     - Launch: Input Item, Charge Duration, Speed, Deviation
     - Projectile: Damage, Gravity, On-Hit-Commands, Ignores-Arrow-Deflection, Colors 
 - Drill
