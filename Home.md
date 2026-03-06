@@ -45,4 +45,5 @@ Idk. If it looks good I might merge it :)
 - Blaze Rods do not set players on fire (if someone provides a command that works reliably I can fix this)
 - Launch Data for Ender-Pearl, Trident & Sawblade can not be adjusted
 - Railgun Projectiles look like they are flying in the wrong direction - This is a general minecraft issue, check out my fix in case you do not have another mod installed that fixes that:
+- Railgun sound design - The railgun sounds behave a little different then normal. It also now plays a little "ding" sound when a shot is fully charged. This is because I could not get the charge sound to line up with custom charge times. If someone comes up with an idea for sound design for variable charge times I would be open to it (pitch alone does not seem to work, due to it being limited to I think 0.5 - 2, and I am not sure what the exact lengths of the charge sounds are)
 - No port to other versions is planned at the moment
