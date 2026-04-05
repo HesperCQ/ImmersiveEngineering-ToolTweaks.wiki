@@ -21,13 +21,15 @@ This Add-On is supposed to make adjusting IE Tools easier.
     - Also shows recipe for Advanced Drill Heads Blueprint if recipe exists
     - Railgun Ammunition shows stats (extra text can be added via resource pack to explain what happens due to on-hit-commands)
 - Some default content
-  - Added Diamond Drill Head
-  - Added Netherite Drill Head
-  - Added Echo Drill Head (Example for Vein Mining)
-  - Added Pneumatic Drill Head (Example for Mining Depth)
+  - Added Diamond Drill Head (4x4x1)
+  - Added Netherite Drill Head (5x5x1)
+  - Added Echo Drill Head (Vein Mining)
+  - Added Pneumatic Drill Head (3x3x3)
   - Added Recipes for new drill heads using a new custom blueprint
+  - Modified Aluminum Rods to charge twice as fast
   - Modified Blaze Rods to no longer set players on fire (due to no command existing for setting players on fire). Instead they can set blocks on fire and the on fire duration for mobs was tripled
-  - Added Lightning Rods as railgun ammunition (they have a longer charge time and spawn lightning during thunderstorms) 
+  - Added Lightning Rods as railgun ammunition (they spawn lightning during thunderstorms)
+  - Modified Ender Rods to apply the glow effect or be placed on solid blocks
 
 ## Quick Start for Modpack Authors / Server Admins
 - Adding Drill Heads
