@@ -1,8 +1,9 @@
 If you want to look at examples on how to customize the mod, check out the [Example Data & Resource Pack](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/tree/Example_Packs_1.20.1).
 
 Included examples:
-- Remove existing drill head & projectile from the default content (data)
---- LINK packfile (This file contains a filter that allows us to "remove" files from the mods data. In this case we remove the drill head, its recipe & the railgun projectile we do not want)
+- Data
+- Remove existing drill head & projectile from the default content
+--- [pack.mcmeta](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/blob/Example_Packs_1.20.1/IE_HCQ_TT_Example_Datapack/pack.mcmeta) (You can add files in the filter that you do not want to remove from the original mod data. If you are using KubeJS check out LINK########### instead)
 
 - Modify drill head (data)
 --- LINK json
