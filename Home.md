@@ -32,9 +32,9 @@ This Add-On is supposed to make adjusting IE Tools easier.
   - Modified Ender Rods to apply the glow effect or be placed on solid blocks
 
 ## Quick Start for Modpack Authors / Server Admins
-- Adding Drill Heads
-- Adjusting Railgun Ammo  
-- Disabling Default Content
+- [Example Data & Resource Pack](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/wiki/Example-Packs)
+- [Using Data Packs](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/wiki/Using-Data-Packs)  
+- [Using Resource Packs](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/wiki/Using-Resource-Packs)
 
 ## How to contribute
 ### Translations
