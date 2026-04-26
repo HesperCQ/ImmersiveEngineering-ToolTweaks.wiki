@@ -1,6 +1,7 @@
 You can find the example files here:  
 [Example Data & Resource Pack](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/tree/Example_Packs_1.20.1).
 
+Resource packs are entirely optional but can offer more customization. I recommend using some way of automatically applying the texture packs, like KubeJS for example.
 ---
 
 ## Included Examples
