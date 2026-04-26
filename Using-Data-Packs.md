@@ -9,7 +9,7 @@ You can use the [pack.mcmeta](https://github.com/HesperCQ/ImmersiveEngineering-T
 })`
 
 # Add Drill Head
-You can add a drill head by adding a drill head file to your datapack (or change a drill by adding a file with the same name as an existing one). Check out the example datapack #### to see how the files look and where you need to place them in your datapack. Alternatively check out the data folder ##### of the mod for more examples.
+You can add a drill head by adding a drill head file to your datapack (or change a drill by adding a file with the same name as an existing one). Check out the [example datapack](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/tree/Example_Packs_1.20.1/IE_HCQ_TT_Example_Datapack) to see how the files look and where you need to place them in your datapack. Alternatively check out the [data]() folder of the mod for more examples.
 
 Below is a short explanation of what the attributes in the files control.
 
