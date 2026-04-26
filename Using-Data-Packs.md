@@ -9,7 +9,7 @@ You can use the [pack.mcmeta](https://github.com/HesperCQ/ImmersiveEngineering-T
 })`
 
 # Add Drill Head
-You can add a drill head by adding a drill head file to your datapack (or change a drill by adding a file with the same name as an existing one). Check out the [example datapack](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/tree/Example_Packs_1.20.1/IE_HCQ_TT_Example_Datapack) to see how the files look and where you need to place them in your datapack. Alternatively check out the [data]() folder of the mod for more examples.
+You can add a drill head by adding a drill head file to your datapack (or change a drill by adding a file with the same name as an existing one). Check out the [example datapack](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/wiki/Example-Packs) to see how the files look and where you need to place them in your datapack. Alternatively check out the [data](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/tree/1.20.1/src/main/resources/data/ie_hcq_tool_tweaks) folder of the mod for more examples.
 
 Below is a short explanation of what the attributes in the files control.
 
@@ -28,7 +28,7 @@ Below is a short explanation of what the attributes in the files control.
 Drill head recipes are added like any other recipe. Just make sure that the output sets the nbt data correctly for the drill head you want. You have to set the nbt attribute "drillhead_variant_id" to the id of the drill head definition (the name of the file). Example for the netherite drill head recipe output: `{"item": "ie_hcq_tool_tweaks:drillhead", "nbt": "{drillhead_variant_id:netherite}"}` [Full Recipe](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/blob/1.20.1/src/main/resources/data/ie_hcq_tool_tweaks/recipes/drillheads/netherite.json)
 
 # Adjust / Add Railgun Ammunition
-You can add a railgun projectile by adding a railgun_projectile file to your datapack (or change a projectile by adding a file with the same name as an existing one). Check out the example datapack #### to see how the files look and where you need to place them in your datapack. Alternatively check out the data folder ##### of the mod for more examples.
+You can add a railgun projectile by adding a railgun_projectile file to your datapack (or change a projectile by adding a file with the same name as an existing one). Check out the [example datapack](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/wiki/Example-Packs) to see how the files look and where you need to place them in your datapack. Alternatively check out the [data](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/tree/1.20.1/src/main/resources/data/ie_hcq_tool_tweaks) folder of the mod for more examples.
 
 Below is a short explanation of what the attributes in the files control.
 ## Attributes
