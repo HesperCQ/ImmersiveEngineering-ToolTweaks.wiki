@@ -21,8 +21,8 @@ Resource packs are entirely optional but can offer more customization. If you wa
 - [blaze.json](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/blob/Example_Packs_1.20.1/IE_HCQ_TT_Example_Datapack/data/ie_hcq_tool_tweaks/recipes/drillheads/blaze.json) This is a custom recipe for the drill head.
 
 #### ...with custom texture & name (Resource Pack)
-- [orange.png](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/blob/Example_Packs_1.20.1/IE_HCQ_TT_Example_Resourcepack/textures/item/3d_drillheads/orange.png)
-- [en_us.json](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/blob/Example_Packs_1.20.1/IE_HCQ_TT_Example_Resourcepack/lang/en_us.json)
+- [orange.png](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/blob/Example_Packs_1.20.1/IE_HCQ_TT_Example_Resourcepack/assets/ie_hcq_tool_tweaks/textures/item/3d_drillheads/orange.png)
+- [en_us.json](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/blob/Example_Packs_1.20.1/IE_HCQ_TT_Example_Resourcepack/assets/ie_hcq_tool_tweaks/lang/en_us.json)
 
 ### Modify railgun projectile by overwriting existing file (Data Pack)
 - [graphite_rod.json](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/blob/Example_Packs_1.20.1/IE_HCQ_TT_Example_Datapack/data/ie_hcq_tool_tweaks/railgun_projectiles/graphite_rod.json)
@@ -31,4 +31,4 @@ Resource packs are entirely optional but can offer more customization. If you wa
 - [fishing_rod.json](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/blob/Example_Packs_1.20.1/IE_HCQ_TT_Example_Datapack/data/ie_hcq_tool_tweaks/railgun_projectiles/fishing_rod.json)
 
 #### ...with custom info text (Resource Pack)
-- [en_us.json](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/blob/Example_Packs_1.20.1/IE_HCQ_TT_Example_Resourcepack/lang/en_us.json)
+- [en_us.json](https://github.com/HesperCQ/ImmersiveEngineering-ToolTweaks/blob/Example_Packs_1.20.1/IE_HCQ_TT_Example_Resourcepack/assets/ie_hcq_tool_tweaks/lang/en_us.json)
